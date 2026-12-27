@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+catboost_info/
+data/
+cache/*.npz
+cache/*.csv
+cache/*.txt
+cache/*.json
+!cache/mhc_pins.json

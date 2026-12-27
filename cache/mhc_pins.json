@@ -1,0 +1,131 @@
+{
+  "benchmark": "Official OpenVax MHCflurry / IEDB Curated Quantitative Human HLA Class-I (HLA-A/B/C) Peptide-MHC Binding Affinity Suite",
+  "raw_files": {
+    "allele_sequences.20231025.tar.bz2": {
+      "url": "https://github.com/openvax/mhcflurry/releases/download/pre-2.1/allele_sequences.20231025.tar.bz2",
+      "bytes": 2108094,
+      "sha256": "72b898b9676032a204af4e052c0eb75cff697cdd860f55abde071432201f6d2b"
+    },
+    "data_curated.20231023.tar.bz2": {
+      "url": "https://github.com/openvax/mhcflurry/releases/download/pre-2.1/data_curated.20231023.tar.bz2",
+      "bytes": 77540318,
+      "sha256": "784dc4c9769d4c0e836f07f7d358d753af96778dd2b359d42ff7d19f983ee640"
+    }
+  },
+  "corpus": {
+    "raw_affinity_rows": 249802,
+    "matched_human_hla_rows": 193306,
+    "deduplicated_pairs": 169779,
+    "unique_peptides": 39229,
+    "unique_9mer_clusters": 31358,
+    "unique_alleles": 130,
+    "pseudosequence_length": 34,
+    "locus_pair_counts": {
+      "HLA-A": 107275,
+      "HLA-B": 59554,
+      "HLA-C": 2950
+    },
+    "binders_le_500nm": 46777,
+    "binder_rate_pct": 27.55,
+    "y_score_mean": 0.2838,
+    "y_score_std": 0.2698
+  },
+  "seeds": [
+    42,
+    137,
+    256,
+    512,
+    1024
+  ],
+  "splits": {
+    "cold_peptide": [
+      {
+        "seed": 42,
+        "n_train": 119104,
+        "n_valid": 16928,
+        "n_test": 33747,
+        "test_binders": 9470,
+        "test_binder_rate_pct": 28.06
+      },
+      {
+        "seed": 137,
+        "n_train": 118364,
+        "n_valid": 16750,
+        "n_test": 34665,
+        "test_binders": 9657,
+        "test_binder_rate_pct": 27.86
+      },
+      {
+        "seed": 256,
+        "n_train": 118903,
+        "n_valid": 16480,
+        "n_test": 34396,
+        "test_binders": 9276,
+        "test_binder_rate_pct": 26.97
+      },
+      {
+        "seed": 512,
+        "n_train": 119212,
+        "n_valid": 16861,
+        "n_test": 33706,
+        "test_binders": 9440,
+        "test_binder_rate_pct": 28.01
+      },
+      {
+        "seed": 1024,
+        "n_train": 117240,
+        "n_valid": 17773,
+        "n_test": 34766,
+        "test_binders": 9581,
+        "test_binder_rate_pct": 27.56
+      }
+    ],
+    "cold_allele": [
+      {
+        "seed": 42,
+        "n_train": 125837,
+        "n_valid": 7583,
+        "n_test": 36359,
+        "n_test_alleles": 26,
+        "test_binders": 9945,
+        "test_binder_rate_pct": 27.35
+      },
+      {
+        "seed": 137,
+        "n_train": 114242,
+        "n_valid": 15554,
+        "n_test": 39983,
+        "n_test_alleles": 26,
+        "test_binders": 11375,
+        "test_binder_rate_pct": 28.45
+      },
+      {
+        "seed": 256,
+        "n_train": 128925,
+        "n_valid": 18811,
+        "n_test": 22043,
+        "n_test_alleles": 26,
+        "test_binders": 6038,
+        "test_binder_rate_pct": 27.39
+      },
+      {
+        "seed": 512,
+        "n_train": 120617,
+        "n_valid": 3463,
+        "n_test": 45699,
+        "n_test_alleles": 26,
+        "test_binders": 12370,
+        "test_binder_rate_pct": 27.07
+      },
+      {
+        "seed": 1024,
+        "n_train": 120647,
+        "n_valid": 24934,
+        "n_test": 24198,
+        "n_test_alleles": 26,
+        "test_binders": 5883,
+        "test_binder_rate_pct": 24.31
+      }
+    ]
+  }
+}
